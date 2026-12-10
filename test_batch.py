@@ -9,7 +9,7 @@ from ultralytics import YOLO
 model = YOLO(r"runs\detect\runs\train\license_plate\weights\best.pt")
 
 IMAGES_FOLDER = "License-Plate-Recognition-4/test/images"
-API_KEY       = "AIzaSyBWvrqOgrf0MV2LLAj-tLRxC5uZ87wn3kU"  # Paste your key here
+API_KEY       = "AQ.Ab8RN6KmKApB0Xa5g9HZorBVTy5fmC27FgABB-5v95ABF39rSA"  # Paste your key here
 
 # ── Configure Gemini ──────────────────────────────────────────────────────────
 genai.configure(api_key=API_KEY)
